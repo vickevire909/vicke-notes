@@ -5,5 +5,5 @@
   "trailingComma": "es5",
   "printWidth": 100,
   "plugins": ["prettier-plugin-tailwindcss"],
-  "tailwindFunctions": ["clsx", "cva", "twMerge", "cn"]
+  "tailwindFunctions": ["clsx", "cva", "twMerge", "cn", "cx"]
 }

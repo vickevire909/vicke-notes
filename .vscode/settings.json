@@ -20,5 +20,6 @@
   "editor.quickSuggestions": {
     "strings": "on"
   },
-  "js/ts.preferences.autoImportSpecifierExcludeRegexes": ["^(node:)?os$"]
+  "js/ts.preferences.autoImportSpecifierExcludeRegexes": ["^(node:)?os$"],
+  "tailwindCSS.classFunctions": ["cva", "cx"]
 }
