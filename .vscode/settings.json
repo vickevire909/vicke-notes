@@ -21,5 +21,9 @@
     "strings": "on"
   },
   "js/ts.preferences.autoImportSpecifierExcludeRegexes": ["^(node:)?os$"],
-  "tailwindCSS.classFunctions": ["cva", "cx"]
+  "json.schemaDownload.trustedDomains": {
+    "https://turborepo.dev": true
+  },
+  "eslint.workingDirectories": [{ "mode": "auto" }],
+  "tailwindCSS.classFunctions": ["clsx", "cva", "twMerge", "cn", "cx"]
 }

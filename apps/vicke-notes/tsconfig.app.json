@@ -1,0 +1,17 @@
+{
+  "$schema": "https://www.schemastore.org/tsconfig",
+  "extends": [
+    "@vickevire909/typescript-config/base.json",
+    "@vickevire909/typescript-config/browser.json",
+    "@vickevire909/typescript-config/solid-js.json"
+  ],
+  "compilerOptions": {
+    "outDir": "dist",
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "types": ["vite/client"],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
+}

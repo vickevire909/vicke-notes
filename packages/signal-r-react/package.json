@@ -1,0 +1,32 @@
+{
+  "name": "@vickevire909/signal-r-react",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsdown --dts --watch",
+    "build": "tsdown --dts",
+    "lint": "eslint .",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "@vickevire909/signal-r-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "@microsoft/signalr": ">=10",
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vickevire909/eslint-config": "workspace:*",
+    "@vickevire909/typescript-config": "workspace:*",
+    "eslint": "^9.39.5",
+    "tsdown": "^0.22.14",
+    "typescript": "~6.0.3"
+  },
+  "exports": {
+    ".": "./dist/index.mjs"
+  }
+}
