@@ -1,0 +1,26 @@
+{
+  "name": "@vickevire909/signal-r-core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsdown --dts --watch",
+    "build": "tsdown --dts",
+    "lint": "eslint .",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "peerDependencies": {
+    "@microsoft/signalr": ">=10"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@vickevire909/eslint-config": "workspace:*",
+    "@vickevire909/typescript-config": "workspace:*",
+    "eslint": "^9.39.5",
+    "tsdown": "^0.22.14",
+    "typescript": "~6.0.3"
+  },
+  "exports": {
+    ".": "./dist/index.mjs"
+  }
+}

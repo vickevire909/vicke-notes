@@ -1,0 +1,28 @@
+{
+  "name": "@vickevire909/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./base": "./base.js",
+    "./react-library": "./react-library.js",
+    "./solid-js-app": "./solid-js-app.js",
+    "./tanstack": "./tanstack.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^24.13.3",
+    "@tanstack/eslint-plugin-router": "^1.162.0",
+    "@types/eslint-config-prettier": "^6.11.3",
+    "@vickevire909/typescript-config": "workspace:*",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^9.1.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-solid": "^0.14.5",
+    "eslint-plugin-turbo": "^2.10.7",
+    "globals": "^17.8.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.65.0"
+  }
+}

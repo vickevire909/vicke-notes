@@ -1,0 +1,13 @@
+{
+  "$schema": "https://www.schemastore.org/tsconfig",
+  "extends": [
+    "@vickevire909/typescript-config/base.json",
+    "@vickevire909/typescript-config/library.json",
+    "@vickevire909/typescript-config/browser.json"
+  ],
+  "compilerOptions": {
+    "outDir": "dist"
+  },
+  "include": ["src", "tsdown.config.ts"],
+  "exclude": ["node_modules", "dist", "build", "coverage"]
+}

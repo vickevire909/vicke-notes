@@ -1,4 +1,6 @@
 # Ignore artifacts:
 build
 coverage
+.turbo
+pnpm-lock.yaml
 **/routeTree.gen.ts

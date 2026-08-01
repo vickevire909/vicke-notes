@@ -1,5 +1,4 @@
 import { RouterProvider, createRouter } from '@tanstack/solid-router';
-
 import { routeTree } from './routeTree.gen';
 
 const router = createRouter({ routeTree });
